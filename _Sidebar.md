@@ -1,3 +1,2 @@
-Dynmap: http://a-namedsmp.ddns.net:8066/
-IP: `IP: a-namedsmp.ddns.net:25587`
-Website:  http://anunnamedsmp.rf.gd/homepage.html
+Tired of large, pay-to-win servers that dont care about the average player? Want a small, laid-back community to play with? Then consider our Unnamed SMP. We have some quality of life plugins and datapacks. One-Player-Sleep, Dynmap, CoreAntiGrief and discordSRV Our server is online 24/7 and has a dedicated Java Programmer. Besides that, the map is currently 15k x 15k big.To join our server, first join our Discord and have a chat with our Team so we can introduce you. See you there !
+
