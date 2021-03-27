@@ -1,1 +1,1 @@
-Welcome to the minecraftfiles wiki!
+Welcome to the Unnamed SMP wiki. This page is still a WiP
