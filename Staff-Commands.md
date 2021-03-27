@@ -1,6 +1,6 @@
 **Trial/Replacement Mods**
 All default commands +
-- `/co i Inspector`
+- `/co i` Block Inspector
 - `/spi see inv <user>` Check Player Inventory
 - `/warn <user> [rule]`
 - `/history <user>` Check someone's punishment log
