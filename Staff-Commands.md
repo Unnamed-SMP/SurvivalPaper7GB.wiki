@@ -1,4 +1,4 @@
-**Helper Commands**
+**Trial/Replacement Mods**
 All default commands +
 - `/co i Inspector`
 - `/spi see inv <user>` Check Player Inventory
