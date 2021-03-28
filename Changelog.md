@@ -1,3 +1,5 @@
+## v2.11c
+- `/trigger ch_toggle` has been moved to `/coords`
 ## v2.11b
 Now you will need a normal crafting table instead of a smoker to make black dye from coal. 
 # v2.11
