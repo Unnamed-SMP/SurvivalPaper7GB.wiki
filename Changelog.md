@@ -1,3 +1,5 @@
+### v2.12c
+- Default selling/buying shopkeepers will now accept diamonds and diamond blocks are currency rather than emeralds. Credits: @TheMaltese-Hacker
 ### v2.12b
 - Removed two old datapacks (Coal-to-dye, trident)
 - Added coal-to-dye datapack + trident datapack. Recipe is the same as the one in 2.9
