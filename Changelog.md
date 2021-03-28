@@ -9,7 +9,7 @@
 - Attempt at fixing issue #18 and #19
 ## v2.11c
 - `/trigger ch_toggle` has been moved to `/coords`
-## v2.11b
+## [v2.11b](https://github.com/Normolo/unnamedsmp/releases/tag/v2.11b)
 Now you will need a normal crafting table instead of a smoker to make black dye from coal. 
 # v2.11
 Added coal to black dye plugin (coded by me) to the server, will be implemented on next reboot.
