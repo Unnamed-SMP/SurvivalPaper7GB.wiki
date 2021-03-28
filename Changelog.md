@@ -1,3 +1,7 @@
+### v2.12b
+- Removed two old datapacks (Coal-to-dye, trident)
+- Added coal-to-dye datapack + trident datapack. Recipe is the same as the one in 2.9
+
 # [v2.12](https://github.com/Normolo/unnamedsmp/releases/tag/v2.12)
 - Minor changes to clear-lag plugin to improve laggy situations
 - Denied anti-spam measures execution by GP on behalf of suggestion `#51`
