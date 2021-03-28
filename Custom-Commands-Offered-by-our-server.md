@@ -2,6 +2,8 @@
 - `/web` To get a link to our website
 - `/discord` To get a link to our discord
 - `/git` To get a link to the github
+- `/trigger grave` Get coords to your last grave
+- `/coord` Open menu coords
 
 ## Mail
 - `/mail <user>` Mail someone who is offline
@@ -23,5 +25,6 @@
 - `/tpahere <user>` Ask someone to TPA to you
 - `/tpacancel` Cancel your TPA request
 - `/tpaccept` Accept your TPA request
+
 
 [^1]: We do not support `/tell` and `/w` due to conflicting plugin reasons.
