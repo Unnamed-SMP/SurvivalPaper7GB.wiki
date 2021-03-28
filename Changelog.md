@@ -7,6 +7,7 @@
 - Denied anti-spam measures execution by GP on behalf of suggestion `#51`
 - Bugfix with running `/coords` would give an error
 - Attempt at fixing issue #18 and #19
+
 ## v2.11c
 - `/trigger ch_toggle` has been moved to `/coords`
 ## [v2.11b](https://github.com/Normolo/unnamedsmp/releases/tag/v2.11b)
