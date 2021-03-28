@@ -3,7 +3,7 @@
 - `/discord` To get a link to our discord
 - `/git` To get a link to the github
 - `/trigger grave` Get coords to your last grave
-- `/coord` Open menu coords
+- `/coord` Toggle coordinate HUD
 
 ## Mail
 - `/mail <user>` Mail someone who is offline
