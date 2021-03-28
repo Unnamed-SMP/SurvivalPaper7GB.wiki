@@ -1,2 +1,12 @@
-Tired of large, pay-to-win servers that dont care about the average player? Want a small, laid-back community to play with? Then consider our Unnamed SMP. We have some quality of life plugins and datapacks. One-Player-Sleep, Dynmap, CoreAntiGrief and discordSRV Our server is online 24/7 and has a dedicated Java Programmer. Besides that, the map is currently 15k x 15k big.To join our server, first join our Discord and have a chat with our Team so we can introduce you. See you there !
+# Information
+- [Custom Commands Offered by our server](https://github.com/Normolo/unnamedsmp/wiki/Custom-Commands-Offered-by-our-server)
+- [Frequently Asked Questions](https://github.com/Normolo/unnamedsmp/wiki/Frequently-Asked-Questions)
+- [Information](https://github.com/Normolo/unnamedsmp/wiki/Information)
+
+# Logging
+- [Changelog](https://github.com/Normolo/unnamedsmp/wiki/changelog)
+- [Outages](https://github.com/Normolo/unnamedsmp/wiki/Information)
+
+# Staff
+- [Staff Commands](https://github.com/Normolo/unnamedsmp/wiki/Staff-Commands)
 
