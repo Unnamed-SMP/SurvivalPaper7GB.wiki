@@ -5,7 +5,7 @@
 
 # Logging
 - [Changelog](https://github.com/Normolo/unnamedsmp/wiki/changelog)
-- [Outages](https://github.com/Normolo/unnamedsmp/wiki/Information)
+- [Outages](https://github.com/Normolo/unnamedsmp/wiki/Outages)
 
 # Staff
 - [Staff Commands](https://github.com/Normolo/unnamedsmp/wiki/Staff-Commands)
