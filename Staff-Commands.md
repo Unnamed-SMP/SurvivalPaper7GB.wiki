@@ -18,4 +18,3 @@ All helper commands +
 
 **Known Problems**
 - `/spi` not working. Due to plugin error
-- `/tempban` not working due to plugin error, use `/jail`
