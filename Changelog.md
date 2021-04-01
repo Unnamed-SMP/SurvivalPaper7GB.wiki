@@ -1,3 +1,10 @@
+### v2.12d
+Clear lag chat-updates
+```css
+- [ClearLag] Ground Items getting removed in X seconds
+< [ClearLag] X Entit(e/s) have been removed > [ClearLag] X Entites have been removed
+``` 
+
 ### v2.12c
 - Default selling/buying shopkeepers will now accept diamonds and diamond blocks are currency rather than emeralds. Credits: @TheMaltese-Hacker.
 ### v2.12b
