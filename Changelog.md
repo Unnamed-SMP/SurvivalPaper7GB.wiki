@@ -1,3 +1,5 @@
+### v2.12e
+- Added `/grave` command to staff members so they can now open graves
 ### v2.12d
 Clear lag chat-updates
 ```css
