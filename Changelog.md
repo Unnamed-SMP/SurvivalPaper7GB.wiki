@@ -1,3 +1,13 @@
+### v2.13b
+- Increased ClearLag entity purge time warning from 5 seconds to 13 seconds.
+```css
+New: [Clear Lag] Ground items getting removed in 13 seconds
+Old: [Clear Lag] Ground items getting removed in  5 seconds
+```
+# [v2.13](https://github.com/Unnamed-SMP/SurvivalPaper7GB/releases/tag/v2.13)
+- Added `/claimtools` to receive a golden shovel to set out a claim area
+- Added vienminer datapack. This mines the entire vien for you when breaking a single block. Enchantments still apply
+
 ### v2.12e
 - Added `/grave` command to staff members so they can now open graves
 ### v2.12d
